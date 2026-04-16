@@ -1,0 +1,86 @@
+{
+    "operation": [
+        {
+            "id": "1",
+            "name": "OPERATION",
+            "path": "/OperationAll",
+            "descriptionAll": [
+                {
+                    "textDisplay": "",
+                    "htmlPage": "",
+                    "linkPage": "",
+                    "component": "",
+                    "frontimagename": "system.png"
+                }
+            ],
+            "children": [
+                {
+                    "id": "sub_module1",
+                    "name": "OPERATING PRINCIPLE OF THE EQUIPMENT",
+                    "children": []
+                },
+                {
+                    "id": "sub_module2",
+                    "name": "3D COMPARTMENT LAYOUTS",
+                    "children": [
+                        {
+                            "id": "sub_module2",
+                            "name": "LOCATION OF UNITS*",
+                            "path": "/Operation/3D_comp_layout/Location_of_units",
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "sub_module3",
+                    "name": "MODES OF OPERATION",
+                    "children": [
+                        {
+                            "id": "sub_module2",
+                            "name": "AUTONOMOUS(LYNX U2)",
+                            "path": "/Operation/Modes_of_opertn/Autonomous/Opt.philetc",
+                            "description": [
+                                {
+                                    "textDisplay": "Demo",
+                                    "htmlPage": "",
+                                    "linkPage": "",
+                                    "component": "FireForm"
+                                }
+                            ],
+                            "children": []
+                           
+                        },
+                        {
+                            "id": "sub_module4",
+                            "name": "CENTRALISED(CMS)",
+                            "path": "/Operation/Modes_of_opertn/Centralised/Opt.philetc",
+                            "description": [
+                                {
+                                    "textDisplay": "",
+                                    "htmlPage": "",
+                                    "linkPage": "http://192.168.0.20:9001/html",
+                                    "component": ""
+                                }
+                            ],
+                            "children": []
+                        }
+                    ]
+                },
+                {
+                    "id": "sub_module5",
+                    "name": "EXTERNAL SYSTEM SIMULATION",
+                    "path": "/Operation/Extnl_Sys_simltr",
+                    "description": [
+                        {
+                            "textDisplay": "",
+                            "htmlPage": "",
+                            "linkPage": "",
+                            "component": "OperationLauncher"
+                        }
+                    ],
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,787 @@
+{
+    "ECSData": [
+        {
+            "id": "2",
+            "label": "CMU SYSTEM CONTROLLER UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/CMU SYSTEM CONTROLLER UNAVAILABLE.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/CMU_SYSCTRL_UA",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "label": "COTS TRACK DATA DESIGNATION UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/COTS TRACK DATA DESIGNATION UNAVAILABLE.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/COTS/TDNA"
+
+        },
+        {
+            "id": "4",
+            "label": "EON-P TRACK DATA DESIGNATION UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/EON(P) TRACK DATA DESIGNATION UNAVAILABLE.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/EONP/TDNA"
+
+        },
+        {
+            "id": "5",
+            "label": "EON-SB TRACK DATA DESIGNATION UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/EON(SB) TRACK DATA DESIGNATION UNAVAILABLE.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/EONSB/TDNA"
+
+        },
+        {
+            "id": "6",
+            "label": "SSR TRACK DATA DESIGNATION UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/SSR TRACK DATA DESIGNATION UNAVAILABLE.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/SSR/TDNA"
+
+        },
+        {
+            "id": "7",
+            "label": "TREBOVANIE-M AND SHTIL TRACK DATA DESIGNATION UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TREBOVANIE & SHTIL TRACK DATA DESIGNATION UNAVAILABLE.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/TBSH/TDNA"
+
+        },
+
+        {
+            "id": "8",
+            "label": "CMU SYSTEM CONTROLLER LINK WITH-SWIO UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/CMU SYSTEM CONTROLLER LINK WITH SWIO UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "9",
+            "label": "CMU SYSTEM CONTROLLER LINK WITH-VIA UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/CMU SYSTEM CONTROLLER LINK WITH VIA UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "10",
+            "label": "CMU SYSTEM CONTROLLER LINK WITH-RVI UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/CMU SYSTEM CONTROLLER LINK WITH RVI UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "11",
+            "label": "TCC-SYSTEM CONTROLLER UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TCC SYSTEM CONTROLLER UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "12",
+            "label": "TCC-HMI CONTROL UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TCC HMI CONTROL UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "13",
+            "label": "TCC-DISPLAY DONGLE UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TCC DISPLAY DONGLE UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "14",
+            "label": "TCC-TCC SCAN CONVERTED VIDEO UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TCC SCAN CONVERTED VIDEO UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "15",
+            "label": "TCC-TID UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TCC TID UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "16",
+            "label": "TCC-TID TOUCH FUNCTION UNAVAILABLE ",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TCC TID TOUCH FUNCTION UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "17",
+            "label": "WCC-SYSTEM CONTROLLER UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TM_FACTORY_ALIGNMENT_DATA.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "18",
+            "label": "WCC-HMI CONTROL UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TM_FACTORY_ALIGNMENT_DATA.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "19",
+            "label": "WCC-DISPLAY DONGLE UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TM_FACTORY_ALIGNMENT_DATA.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "20",
+            "label": "WCC-SCAN CONVERTED VIDEO UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TM_FACTORY_ALIGNMENT_DATA.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/WCC/SCVNA",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "21",
+            "label": "WCC-TID UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TM_FACTORY_ALIGNMENT_DATA.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "22",
+            "label": "WCC-TID TOUCH FUNCTION UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TM_FACTORY_ALIGNMENT_DATA.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "23",
+            "label": "WCC-CASAULTY CONTROL UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TM_FACTORY_ALIGNMENT_DATA.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        },       {
+            "id": "24",
+            "label": "REFERENCE DATA UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/REFERENCE DATA UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+    ]
+}

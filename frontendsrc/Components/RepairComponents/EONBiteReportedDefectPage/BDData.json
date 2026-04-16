@@ -1,0 +1,840 @@
+{
+  "BDData": [
+    {
+      "id": "1",
+      "label": "SYSTEM CONTROLLER - ECU LINK UNAVAILABLE",
+      "imageLink": "/image/image8.PNG",
+      "videoLink": "/video/Antenna_Units.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                "TVC Not Work 1 "
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "EOD LINK UNAVAILABLE",
+      "imageLink": "/image/image6.PNG",
+      "videoLink": "/video/CMU.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out1 is very neccesary to do Wipe out function",
+                "TVC Wipe Out1 "
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "THERMAL IMAGER (IRC) LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 2 is very neccesary to do Wipe out function",
+                "TVC Not Work 2"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "DAY CAMERA (TVC) LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 2 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 2"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "LRF LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 3 is very neccesary to do Wipe out function",
+                "TVC Not Work 3"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "AK630-M1 CONTROLLER LINK NOT OK",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 3 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 3"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "AK630-M2 CONTROLLER LINK NOT OK",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 4 is very neccesary to do Wipe out function",
+                "TVC Not Work 4"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "SRGM76-A1 CONTROLLER LINK NOT OK",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 4 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 4"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "GCU LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 5 is very neccesary to do Wipe out function",
+                "TVC Not Work 5"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "label": "VTM LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 5 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 5"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "label": "LYNX LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 6 is very neccesary to do Wipe out function",
+                "TVC Not Work 6"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "label": "LOG LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 6 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 6"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "label": "WIND LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 7 is very neccesary to do Wipe out function",
+                "TVC Not Work 7"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "label": "LADOGA LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 7 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 7"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "label": "SYSTEM CONTROLLER - GCU LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 8 is very neccesary to do Wipe out function",
+                "TVC Not Work 8 "
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "AK630-M1 CONTROLLER LINK UNAVAILABLE",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 8 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 8"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "TDS INTERFACE-1 -SYS CNTRL -GCU LINK NOT OK",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 9 is very neccesary to do Wipe out function",
+                "TVC Not Work 9"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "label": "ECU-GCU LINK NOT OK",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 9 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 9"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "IHEO 1 - SYS CNTRL -GCU LINK NOT OK",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 9 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 9"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

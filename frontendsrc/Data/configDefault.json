@@ -1,0 +1,43 @@
+
+{
+
+"project":
+[
+
+	{
+	"current_project": "LYNX/INS_TABAR/",
+
+	"project_options":[
+		
+		{
+
+			"project_name":"IACMOD",
+			"ship_name":"INS_ARIHANT"
+	
+		},
+
+	
+		{
+
+			"project_name":"LYNX",                                                  
+			"ship_name":"INS_TABAR"
+	
+		},
+		{
+
+			"project_name":"HUMSA",
+			"ship_name":"INS_SHIVALIK"
+	
+		}
+
+	],
+	"search_path": "/home/pdm/MROT_ALL/mrot/public/Projects/LYNX/INS_TABAR/"
+
+	}
+
+]
+
+
+
+}
+

@@ -1,0 +1,23 @@
+{
+  "THERMAL_IMAGER_Data": [
+    
+    {
+      "imageID":"1",
+      "imagePath":"image5.PNG",
+      "name":"System Page Data Page 3",
+      "data": [
+        {
+          "id":"1",
+          "content": [
+            {
+              "title":"THERMAL IMAGER(L)",
+              "description":"THERMAL IMAGER(L)",
+               "image": "",
+               "pdfLink": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

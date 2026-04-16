@@ -1,0 +1,58 @@
+{
+    "SCData": [  
+        {
+            "id": "2",
+            "label": "TDS-IHEO UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TDS(F, P, SB) TRACK DATA DESIGNATION UNAVAILABLE.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "label": "TDS-SIGHT MANNED STATE UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TSC_DESCRIPTION.pdf",
+            "pageLink": "http://localhost:9001/BD/SC/TDSFPSB/SMUA"
+    
+        }
+    ]
+}

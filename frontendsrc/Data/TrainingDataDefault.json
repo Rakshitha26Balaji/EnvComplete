@@ -1,0 +1,598 @@
+{
+
+
+    "training":[
+        {
+            "id":"1",
+            "name":"TRAINING",
+            "path":"/TrainingAll",
+            
+            "descriptionAll":[
+                {
+                    "textDisplay": "",
+                    "htmlPage": "",
+                    "linkPage": "",
+                    "component": "",
+                    "frontimagename":"system.png"
+                }
+            
+    
+                
+            ],
+        
+            "children":[
+                {
+                    "id":"2",
+                    "name":"SYSTEM TRAINING MODULE",
+                    "children":[
+                       { 
+                           "id":"sub_module1",
+                           "name":"INTRODUCTION",
+                           "path":"/Training/TR_ISmodule/SoftSimulator",
+                           "description":[
+                            {
+                                "textDisplay": "",
+                                "htmlPage": "",
+                                "linkPage": "",
+                                "component": ""
+                            }
+                        
+                           
+                            
+                        ],
+                           "children":[]
+                              
+                       },
+                       { 
+                        "id":"sub_module1",
+                        "name":"DESCRIPTION",
+                        "path":"/Training/TR_ISmodule/SoftSimulator",
+                        "description":[
+                         {
+                             "textDisplay": "",
+                             "htmlPage": "",
+                             "linkPage": "",
+                             "component": ""
+                         }
+                     
+                        
+                         
+                     ],
+                        "children":[]
+                           
+                    },
+                    {
+                        "id":"sub_module1",
+                        "name":"CONTROL PANEL DETAILS",
+                        "path":"/Training/TR_ISmodule/SoftSimulator",
+                        "description":[
+                         {
+                             "textDisplay": "",
+                             "htmlPage": "",
+                             "linkPage": "",
+                             "component": ""
+                         }
+                     
+                        
+                         
+                     ],
+                        "children":[]
+
+                    },
+                    {
+                        "id":"sub_module1",
+                        "name":"OPERATION AND FUNCTION",
+                        "path":"/Training/TR_ISmodule/SoftSimulator",
+                        "description":[
+                         {
+                             "textDisplay": "",
+                             "htmlPage": "",
+                             "linkPage": "",
+                             "component": ""
+                         }
+                     
+                        
+                         
+                     ],
+                        "children":[]
+
+                    }
+            
+                    ]
+                },
+                {
+                    "id":"3",
+                    "name":"SYSTEM DETAILS",
+                    "children":[
+                           {
+                            "id":"sub_module1",
+                            "name":"RUNNING HOUR",
+                            "path":"/Training/SYSTM_Details/RunHrs",
+                            "description": [
+                                {
+                                  "textDisplay": "",
+                                  "htmlPage": "",
+                                  "linkPage": "",
+                                  "component": "",
+                                  "frontimagename": ""
+                                }
+                              ],
+                            "children":[]
+                           },
+                        
+                           {
+                            "id":"sub_module1",
+                            "name":"BLOCK DIAGRAM",
+                            "path":"/Training/SYSTM_Details/BD",
+                            "description": [
+                                {
+                                  "textDisplay": "",
+                                  "htmlPage": "",
+                                  "linkPage": "http://192.168.0.20:9001/weblink1",
+                                  "component": "",
+                                  "frontimagename": ""
+                                }
+                              ],
+                            "children":[]
+                           },
+                               {
+                                "id":"sub_module1",
+                                "name":"SYSTEM BREAKDOWN STRUCTURE",
+                                "path":"/Training/SYSTM_Details/SysBrkDownStruct",
+
+
+                                "description":[
+                                    {
+                                        "textDisplay": "",
+                                        "htmlPage": "",
+                                        "linkPage": "",
+                                        "component": "SSB",
+                                        "maximize":"yes"
+                                    }
+                                
+                                   
+                                    
+                                ],
+
+
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"WIRE LIST & CABLE LIST ",
+                                "path":"/Training/SYSTM_Details/WL",
+                                "children":[]
+                               },
+                               
+                               {
+                                "id":"sub_module1",
+                                "name":"SYSTEM DESCRIPTION",
+                                "path":"/Training/SYSTM_Details/SysDesc",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"EXTERNAL SYSTEM INTERFACE DETAILS",
+                                "path":"/Training/SYSTM_Details/ESIDetails",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"SCHEMATIC DIAGRAMs",
+                                "children":[
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"X-BAND RADAR",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"SYSTEM INTERFACE",
+                                                "path":"/Training/SYSTM_Details/SDs/XBR/SysInterface",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"SIGNAL PROCESSOR",
+                                                "path":"/Training/SYSTM_Details/SDs/XBR/SignalProcessor",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"RADAR CONTROLLER",
+                                                "path":"/Training/SYSTM_Details/SDs/XBR/RadarCTRL",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"FOUR CHANNEL RECEIVER",
+                                                "path":"/Training/SYSTM_Details/SDs/XBR/FourChannelRecv",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"TRACKER SERVO CABINET",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"SERVO CONTROLLER",
+                                                "path":"/Training/SYSTM_Details/SDs/TSC/ServoCTRL",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"LOGISTICS CONTROLLER",
+                                                "path":"/Training/SYSTM_Details/SDs/TSC/LogisticsCTRL",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"TRACKER PROCESSOR CABINET",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"SYNC TIMER INTERFACE PCB                                                               ",
+                                                "path":"/Training/SYSTM_Details/SDs/TPC/SyncPCB",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"I/O PARALLEL IN/OUT",
+                                                "path":"/Training/SYSTM_Details/SDs/TPC/IOparallelin_out",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"PCB,VIDEO DISTRIBUTION",
+                                                "path":"/Training/SYSTM_Details/SDs/TPC/PCBVideoDist",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"COMBAT MANAGEMENT UNIT",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"SYNC TIMER INTERFACE PCB",
+                                                "path":"/Training/SYSTM_Details/SDs/CMU/SyncTimerPCB",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"SWITCHING IO",
+                                                "path":"/Training/SYSTM_Details/SDs/CMU/SwitchingIO",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"REF.DATA INTERFACE",
+                                                "path":"/Training/SYSTM_Details/SDs/CMU/Ref.DataInterface",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"VIDEO INSERTION AMPLIFIER",
+                                                "path":"/Training/SYSTM_Details/SDs/CMU/VideoInsertionAmp",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"RAW VIDEO INTERFACE",
+                                                "path":"/Training/SYSTM_Details/SDs/CMU/RawVideointerface",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"TRACKER CONTROL CONSOLE",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"MONITOR VIDEO MULTIPLEXER",
+                                                "path":"/Training/SYSTM_Details/SDs/TCC/MonitorVideoMult",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"WEAPON CONTROL CONSOLE",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"MONITOR VIDEO MULTIPLEXER  ",
+                                                "path":"/Training/SYSTM_Details/SDs/WCC/MonitorVideoMult",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"I/O CONTROLLER 30  ",
+                                                "path":"/Training/SYSTM_Details/SDs/WCC/IOC30",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"COMPACT WEAPON CONTROL MODULE-A190",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"DISCRETE INTERFACE PCB A190",
+                                                "path":"/Training/SYSTM_Details/SDs/CWCM_190/DiscretePCBA190",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"WIO_CWCM A190",
+                                                "path":"/Training/SYSTM_Details/SDs/CWCM_190/WIO_CWCMA190",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"COMPACT WEAPON CONTROL MODULE–SR",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"RESOLVER INTERFACE PCB",
+                                                "path":"/Training/SYSTM_Details/SDs/CWCM_SR/ResolverPCB",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"DISCRETE INTERFACE PCB",
+                                                "path":"/Training/SYSTM_Details/SDs/CWCM_SR/DiscretePCB",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"RATE GENERATION CARD",
+                                                "path":"/Training/SYSTM_Details/SDs/CWCM_SR/Rategen.Card",
+                                                "children":[]
+                                            },
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"WIO_CWCM30_P_SB",
+                                                "path":"/Training/SYSTM_Details/SDs/CWCM_SR/WIO_CWCM30_P_SB",
+                                                "children":[]
+                                            }
+                                        ]
+                                    },
+                                    
+                                    
+                                    
+                                    {    
+                                        "id":"sub_module2",
+                                        "name":"PERFORMANCE MONITORING SYSTEM",
+                                        "children":[
+                                            {
+                                                "id":"sub_module3",
+                                                "name":"SDI RECEIVER PCB",
+                                                "path":"/Training/SYSTM_Details/SDs/PMS/SDIrecv.PCB",
+                                                "children":[]
+                                            }
+                                        ]
+                                    }
+                                    
+                                   
+                                    
+                                ]
+                               }
+                               
+                             
+                           
+                       
+            
+                    ]
+                },
+                {
+                    "id":"6",
+                    "name":"KNOWLEDGE TESTING SYSTEM",
+                    "children":[
+                       { 
+                           "id":"sub_module1",
+                           "name":"MCQs",
+                           "path":"/Training/Know.Test.Sys/MCQs",
+                           "description":[
+                            {
+                                "textDisplay": "",
+                           
+                                    "htmlPage": "",
+                                    "linkPage": "",
+                                    "component": "MCQ"
+                            }
+                        
+
+                            
+                        ],
+                           "children":[]
+                              
+                       }
+                       
+            
+                    ]
+                },
+                {
+                    "id":"5",
+                    "name":"LEARNING MANAGEMENT SYSTEM",
+                    "children":[
+                       { 
+                           "id":"sub_module1",
+                           "name":"MODULES",
+                           "children":[
+                               {
+                                   "id":"sub_module2",
+                                   "name":"TRACKER CONTROL",
+                                   "path":"/Training/LearningMngSys/Modules/TrackerCTRL",
+                                   "children":[]
+                               },
+                               {
+                                "id":"sub_module2",
+                                "name":"WEAPON CONTROL",
+                                "path":"/Training/LearningMngSys/Modules/WeaponCTRL",
+                                "children":[]
+                            },
+                            {
+                                "id":"sub_module2",
+                                "name":"ENGAGEMENT CONTROL SYSTEM",
+                                "path":"/Training/LearningMngSys/Modules/ECS",
+                                "children":[]
+                            },
+                            {
+                                "id":"sub_module2",
+                                "name":"SIGHT CONTROL",
+                                "path":"/Training/LearningMngSys/Modules/SightCTRL",
+                                "children":[]
+                            },
+                            {
+                                "id":"sub_module2",
+                                "name":"SUPPORT SYSTEMS",
+                                "path":"/Training/LearningMngSys/Modules/SupportSYS",
+                                "children":[]
+                            },
+                            {
+                                "id":"sub_module2",
+                                "name":"SYSTEM LEVEL",
+                                "path":"/Training/LearningMngSys/Modules/Syslevel",
+                                "children":[]
+                            }
+                           ]
+                              
+                       }
+            
+                    ]
+                },
+                {
+                    "id":"4",
+                    "name":"DOCUMENTS",
+                    "children":[
+                      
+                               {
+                                "id":"sub_module1",
+                                "name":"PACKAGING DOCUMENT",
+                                "path":"/Training/Documents/PD",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"INSTALLATION MANUAL",
+                                "path":"/Training/Documents/IM",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"USER HAND BOOK",
+                                "path":"/Training/Documents/UHB",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"CBD VER 1",
+                                "path":"/Training/Documents/CBDv1",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"CBD VER 2",
+                                "path":"/Training/Documents/CBDv2",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"TM PART 1",
+                                "path":"/Training/Documents/TMP1",
+                                "children":[]
+            
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"TM PART 2",
+                                "path":"/Training/Documents/TMP2",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"TM PART 3",
+                                "path":"/Training/Documents/TMP3",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"TM PART 4",
+                                "path":"/Training/Documents/TMP4",
+                                "children":[]
+                               },
+                               {
+                                "id":"sub_module1",
+                                "name":"OEM MANUALS",
+                                "path":"/Training/Documents/OEMmanuals",
+                                "children": [
+                                    {
+                                      "id": "sub_module3",
+                                      "name": "BOOK 1-SENSOR HANDBOOKS",
+                                      "path": "/Training/Documents/OEMmanuals/BOOK_1_SENSOR_HANDBOOKS",
+                                      "children": []
+                                    },
+                                    {
+                                      "id": "sub_module3",
+                                      "name": "BOOK 2-CONSOLES TCC WCC",
+                                      "path": "/Training/Documents/OEMmanuals/BOOK_2_CONSOLES_TCC_WCC",
+                                      "children": []
+                                    },
+                                    {
+                                      "id": "sub_module3",
+                                      "name": "BOOK 3-CONSOLES PMS",
+                                      "path": "/Training/Documents/OEMmanuals/BOOK_3_CONSOLES_PMS",
+                                      "children": []
+                                    },
+                                    {
+                                      "id": "sub_module3",
+                                      "name": "BOOK 4-CONSOLE MODULES",
+                                      "path": "/Training/Documents/OEMmanuals/BOOK_4_CONSOLE_MODULES",
+                                      "children": []
+                                    },
+                                    {
+                                      "id": "sub_module3",
+                                      "name": "BOOK 5- CHILLER UNIT",
+                                      "path": "/Training/Documents/OEMmanuals/BOOK_5_CHILLER_UNIT",
+                                      "children": []
+                                    },
+                                    {
+                                      "id": "sub_module3",
+                                      "name": "BOOK 6- LOCAL REFERENCE SYSTEM",
+                                      "path": "/Training/Documents/OEMmanuals/BOOK_6_LOCAL_REFERENCE_SYSTEM",
+                                      "children": []
+                                    }
+                                  ]
+                               }
+                              
+                           
+                               
+                         
+                         
+                               
+                        
+            
+                    ]
+                }
+               
+               
+                
+            ]
+        }
+        
+        
+        
+        
+           
+        ]
+   
+   }

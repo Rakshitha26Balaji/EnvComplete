@@ -1,0 +1,24 @@
+{
+    "FineWrtTMXList":[
+        {
+            "id": "1",
+            "label": "GM-MR",
+            "key": "GMMR"
+            
+           
+        },
+        {
+            "id": "2",
+            "label": "GM-M1",
+            "key": "GMM1"
+            
+           
+        },
+        {
+            "id": "3",
+            "label": "GM-M2",
+            "key": "GMM2"
+              
+        }
+    ]
+}

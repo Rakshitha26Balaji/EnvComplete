@@ -1,0 +1,401 @@
+{
+  "BDData": [
+    {
+      "id": "1",
+      "label": "CAB 7",
+      "imageLink": "/image/image8.PNG",
+      "videoLink": "/video/Antenna_Units.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                "TVC Not Work 1 "
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "CAB 1 , CAB 2",
+      "imageLink": "/image/image6.PNG",
+      "videoLink": "/video/CMU.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out1 is very neccesary to do Wipe out function",
+                "TVC Wipe Out1 "
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "CAB 3",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 2 is very neccesary to do Wipe out function",
+                "TVC Not Work 2"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "label": "CAB 5",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 2 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 2"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "label": "CAB 6",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 3 is very neccesary to do Wipe out function",
+                "TVC Not Work 3"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "label": "ESI",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 3 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 3"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "label": "SNS",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 4 is very neccesary to do Wipe out function",
+                "TVC Not Work 4"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "DDR",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Wipe Out 4 is very neccesary to do Wipe out function",
+                "TVC Wipe Out 4"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "FDS",
+      "imageLink": "/image/image25.PNG",
+      "videoLink": "/video/TDS.mp4",
+      "pdfLink": "/pdf/1.pdf",
+      "data": [
+        {
+          "ItemDetails": [
+            {
+              "details": [
+                "How this weapon works",
+                "How this weapon is operated"
+              ]
+            }
+          ],
+          "ItemDescription": [
+            {
+              "description": [
+                "TVC Not Work 5 is very neccesary to do Wipe out function",
+                "TVC Not Work 5"
+              ]
+            }
+          ],
+          "Itemrequired": [
+            {
+              "items": [
+                "grease",
+                "oil",
+                "gasket"
+              ]
+            }
+          ],
+          "Toolsrequired": [
+            {
+              "tools": [
+                "crewdriver",
+                "burner"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+    
+  ]
+}

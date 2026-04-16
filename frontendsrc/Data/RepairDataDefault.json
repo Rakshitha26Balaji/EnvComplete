@@ -1,0 +1,154 @@
+{
+    "repair": [
+        {
+            "id":"1",
+            "name":"REPAIR",
+            "path":"/RepairAll",
+
+            "descriptionAll":[
+                {
+                    "textDisplay": "",
+                    "htmlPage": "",
+                    "linkPage": "",
+                    "component": "",
+                    "frontimagename":"system.png"
+                }
+ 
+            ],
+            
+            "children": [
+                {
+                    "id":"2",
+                    "name":"TROUBLESHOOTING & REPAIR",
+                    "children": [
+                        {
+                            "id":"sub_module1",
+                            "name":"FUNCTIONAL DEFECTS",
+                            "path":"/Repair/Trouble&Repair/FunctionalDefectPage/FunctionalDefectPage",
+                            "description": [
+                                {
+                                  "textDisplay": "",
+                                  "htmlPage": "",
+                                  "linkPage":"",
+                                  "component":"FunctionDefectPage",
+                                  "frontimagename": ""
+                                }
+                              ],
+                            "children": []
+                },
+                {
+                    "id":"sub_module1",
+                    "name":"BITE REPORTED DEFECTS",
+                    "path":"/Repair/Trouble&Repair/BiteReportedDefectPage",
+                    "description": [
+                        {
+                          "textDisplay": "",
+                          "htmlPage": "",
+                          "linkPage": "",
+                          "component":"BiteReportedDefectPage",
+                          "frontimagename": ""
+                        }
+                      ],
+                    "children": []
+                },
+                {
+                            "id":"sub_module1",
+                            "name":"ONBOARD PROGRAMMING",
+                            "children": [
+                                        {
+                                            "id":"sub_module2",
+                                            "name":"SYSTEM CONTROLLER",
+                                            "children": [
+                                                {
+                                                    "id":"sub_module11",
+                                                    "name":"PROGRAMMING PROCEDURE",
+                                                    "children": [
+                                                        {
+                                                            "id":"sub_module_1",
+                                                            "path":"/Repair/Trouble&Repair/OnBoardProgm/SysCTRL/ProgmProcedure/Video",
+                                                            "name":"VIDEO",
+                                                            "children": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id":"sub_module2",
+                                            "name":"TOUCH INPUT DEVICE ",
+                                            "children": [
+                                                {
+                                                    "id":"sub_module12",
+                                                    "name":"PROGRAMMING PROCEDURE  ",
+                                                    "children": [
+                                                        {
+                                                            "id":"sub_module_2",
+                                                            "name":"VIDEO  ",
+                                                            "path":"/Repair/Trouble&Repair/OnBoardProgm/TID/ProgmProcedure/Video",
+                                                            "children": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id":"sub_module2",
+                                            "name":"I/O CONTROLLER",
+                                            "children": [
+                                                {
+                                                    "id":"sub_module13",
+                                                    "name":"PROGRAMMING PROCEDURE    ",
+                                                    "children": [
+                                                        {
+                                                            "id":"sub_module_3",
+                                                            "name":"VIDEO    ",
+                                                            "path":"/Repair/Trouble&Repair/OnBoardProgm/IOC/ProgmProcedure/Video",
+                                                            "children": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id":"sub_module2",
+                                            "name":"GRAPHICS CONTROLLER ",
+                                            "children": [
+                                                {
+                                                    "id":"sub_module14",
+                                                    "name":"PROGRAMMING PROCEDURE          ",
+                                                    "children": [
+                                                        {
+                                                            "id":"sub_module_4",
+                                                            "name":"VIDEO       ",
+                                                            "path":"/Repair/Trouble&Repair/OnBoardProgm/GraphicCTRL/ProgmProcedure/Video",
+                                                            "children": []
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                ]
+                    },
+                    {
+                        "id": "sub_module1",
+                        "name": "DEFECT LOG ",
+                        "path": "/Repair/Trouble&Repair/FireForms/DefectLog",
+                        "description": [
+                            {
+                              "textDisplay": "",
+                              "htmlPage": "",
+                              "linkPage": "",
+                              "component": "FireForm",
+                              "frontimagename": ""
+                            }
+                          ],
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]
+}
+
+

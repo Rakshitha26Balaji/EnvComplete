@@ -1,0 +1,8 @@
+.btn_color{
+  /* background-image: linear-gradient(to Right,rgb(255,122,123,0.8),rgb(123,123,34,0.5)); */
+  background-image: linear-gradient(to Right,rgba(183, 99, 238, 0.8),rgba(19, 177, 224, 0.8));
+}
+
+.link_btn{
+  background-image: linear-gradient(to Right,rgba(183, 99, 238, 0.8),rgba(133, 215, 240, 0.8));
+}

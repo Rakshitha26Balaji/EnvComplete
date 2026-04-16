@@ -1,0 +1,21 @@
+.MainPage{
+    /* background-image:linear-gradient(to Right,rgba(132, 186, 218, 0.8),rgba(214, 246, 255, 0.8)), url('/public/Icons/ship1.jpg'); */
+    /* background-image:linear-gradient(to Right,rgba(159, 199, 223, 0.5),rgba(240, 244, 245, 0.6)), url('/public/Icons/o1.jpg'); */
+    /* background-image:linear-gradient(to Right,rgba(159, 199, 223, 0.5),rgba(240, 244, 245, 0.1)), url('/public/Icons/backg1.jpg'); */
+    background-image:linear-gradient(to Right,rgba(159, 199, 223, 0.5),rgba(240, 244, 245, 0.1)), url('/public/Icons/i.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    min-height: 97vh;
+ /* align-items: left; */
+  
+  /* justify-content: left; */
+}
+.sub_card{
+    /* background-image: linear-gradient(to Left,rgba(158, 207, 240, 0.8),rgba(178, 231, 247, 0.8)),url('/public/Icons/ship2.jpeg'); */
+    background-repeat: no-repeat;
+    background-attachment: calc(2n);
+    background-size: cover;
+    /* color: rgb(250, 245, 244); */
+
+}

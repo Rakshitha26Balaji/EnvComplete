@@ -1,0 +1,30 @@
+
+
+
+  .result {
+    margin-top: 20px;
+  }
+  
+  .options {
+    cursor: pointer;
+    border: 2px solid black;
+    padding: 10px;
+  }
+  
+  .selected {
+    background: linear-gradient(to right, #74ebd5, #acb6e5) !important;
+  }
+  
+  ul {
+    list-style-type: none;
+  }
+
+  /* .MuiInputLabel-root{
+    font-size: 22px !important;
+  }
+
+  .MuiInput-root{
+    height: 80px !important;
+  } */
+
+  

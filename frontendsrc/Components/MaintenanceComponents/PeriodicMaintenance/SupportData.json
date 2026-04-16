@@ -1,0 +1,1344 @@
+{
+"SupportData":[
+    {
+      "ID": 1,
+      "Sl_no":"1",
+      "Periodicity":"Weekly",
+      "days":7,
+      
+      "Support": [
+        {
+          "imageLink":"/image/image8.PNG",
+          "videoLink":"PM/video/Antenna_Units.mp4",
+          "textContent":"Function keys when pressed will invoke the corresponding menu. The color for the selected menu will be changed to cyan.",
+          "pdfLink":"/pdf/1.pdf"
+       
+  
+        }
+      ],
+      "Itemrequired":[
+        {
+          "items":["grease","oil","gasket"]
+        }
+      ]
+    
+    },
+    {
+        "ID": 2,
+        "Sl_no":"2",
+        "Periodicity":"Weekly",
+        "days":7,
+        "Support": [
+          {
+            "imageLink":"/image/image6.PNG",
+            "videoLink":"PM/video/CMU.mp4",
+            "textContent":"Selection of the target designation source. The target data will be displayed in the Track Table corresponding to each source.  ",
+            "pdfLink":"/pdf/1.pdf"
+         
+    
+          }
+        ],
+        "Itemrequired":[
+          {
+            "items":["grease","oil","gasket"]
+
+          }
+        ]
+
+    },
+    {
+        "ID": 3,
+        "Sl_no":"3",
+        "days":7,
+        "Periodicity":"Weekly",
+        "Support": [
+          {
+            "imageLink":"/image/image25.PNG",
+            "videoLink":"PM/video/TDS.mp4",
+            "textContent":"For example, when the CORRCTN (F7) Function key is pressed on the WCC, all the parameters and their current numerical values will be displayed on the monitor.",
+            "pdfLink":"/pdf/1.pdf"
+         
+    
+          }
+        ],
+        "Itemrequired":[
+          {
+            "items":["grease","oil","gasket"]
+          }
+        ]
+    },
+    {
+        "ID": 4,
+        "Sl_no":"4",
+        "days":7,
+        "Periodicity":"Weekly",
+        "Support": [
+          {
+            "imageLink":"/image/image20.PNG",
+            "videoLink":"PM/video/TDS_IHEO.mp4",
+            "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+            "pdfLink":"/pdf/1.pdf"
+         
+    
+          }
+        ],
+        "Itemrequired":[
+          {
+            "items":["grease","oil","gasket"]
+          }
+        ]
+
+    },
+    {
+      "ID": 5,
+      "Sl_no":"5",
+      "days":7,
+      "Periodicity":"Weekly",
+      "Support": [
+        {
+          "imageLink":"/image/image20.PNG",
+          "videoLink":"PM/video/TDS_IHEO.mp4",
+          "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+          "pdfLink":"/pdf/1.pdf"
+       
+  
+        }
+      ],
+      "Itemrequired":[
+        {
+          "items":["grease","oil","gasket"]
+        }
+      ]
+
+  },
+  {
+    "ID": 6,
+    "Sl_no":"6",
+    "days":7,
+    "Periodicity":"Weekly",
+    "Support": [
+      {
+        "imageLink":"/image/image20.PNG",
+        "videoLink":"PM/video/TDS_IHEO.mp4",
+        "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+        "pdfLink":"/pdf/1.pdf"
+     
+
+      }
+    ],
+    "Itemrequired":[
+      {
+        "items":["grease","oil","gasket"]
+      }
+    ]
+
+},
+{
+  "ID": 7,
+  "Sl_no":"7",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 8,
+  "Sl_no":"8",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 9,
+  "Sl_no":"9",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 10,
+  "Sl_no":"10",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 11,
+  "Sl_no":"11",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 12,
+  "Sl_no":"12",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 13,
+  "Sl_no":"13",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 14,
+  "Sl_no":"14",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 15,
+  "Sl_no":"15",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 16,
+  "Sl_no":"16",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "textContent":"Check whether the following lamps are glowing.MAINS IN, MAINS OUT, ACH",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 17,
+  "Sl_no":"17",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Check whether the following lamps are glowing.MAINS IN, MAINS OUT, ACH",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 18,
+  "Sl_no":"18",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 19,
+  "Sl_no":"19",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Check the functioning of blowers and fan trays by sensing the air flow.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 20,
+  "Sl_no":"20",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Ensure that the wedge lock attachment for the binoculars is kept clean and is lubricated with thin grease.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Thin grease"]
+    }
+  ]
+
+},
+{
+  "ID": 21,
+  "Sl_no":"21",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Check whether all the lamps are glowing.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 22,
+  "Sl_no":"22",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Check whether all the lamps are glowing.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 23,
+  "Sl_no":"23",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Provision is there to choose the required command with the help of the arrow keys on the console and the same will be selected by pressing the “Enter” pushbutton on TCC console panel.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 24,
+  "Sl_no":"24",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image20.PNG",
+      "videoLink":"PM/video/TDS_IHEO.mp4",
+      "textContent":"Check whether all the lamps are glowing.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 25,
+  "Sl_no":"25",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Tracker Status information like Not Ready, Stand By, Alert,Designation, Acquisition, Tracking Normal, Angular Tracking etc are displayed under this filed. The corresponding indication turns GREEN based on the current tracker operational state.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 26,
+  "Sl_no":"26",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Tracker Status information like Not Ready, Stand By, Alert,Designation, Acquisition, Tracking Normal, Angular Tracking etc are displayed under this filed. The corresponding indication turns GREEN based on the current tracker operational state.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 27,
+  "Sl_no":"27",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Tracker Status information like Not Ready, Stand By, Alert,Designation, Acquisition, Tracking Normal, Angular Tracking etc are displayed under this filed. The corresponding indication turns GREEN based on the current tracker operational state.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 28,
+  "Sl_no":"28",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Tracker Status information like Not Ready, Stand By, Alert,Designation, Acquisition, Tracking Normal, Angular Tracking etc are displayed under this filed. The corresponding indication turns GREEN based on the current tracker operational state.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 29,
+  "Sl_no":"29",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Tracker Status information like Not Ready, Stand By, Alert,Designation, Acquisition, Tracking Normal, Angular Tracking etc are displayed under this filed. The corresponding indication turns GREEN based on the current tracker operational state.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 30,
+  "Sl_no":"30",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Tracker Status information like Not Ready, Stand By, Alert,Designation, Acquisition, Tracking Normal, Angular Tracking etc are displayed under this filed. The corresponding indication turns GREEN based on the current tracker operational state.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 31,
+  "Sl_no":"31",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Tracker Status information like Not Ready, Stand By, Alert,Designation, Acquisition, Tracking Normal, Angular Tracking etc are displayed under this filed. The corresponding indication turns GREEN based on the current tracker operational state.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+{
+  "ID": 32,
+  "Sl_no":"32",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check the functioning of blowers and fan trays by sensing the air flow.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 33,
+  "Sl_no":"33",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TSC.mp4",
+      "textContent":"Check the functioning of blowers and fan trays by sensing the air flow.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 34,
+  "Sl_no":"34",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check the functioning of blowers and fan trays by sensing the air flow.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 35,
+  "Sl_no":"35",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check the functioning of blowers and fan trays by sensing the air flow.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 36,
+  "Sl_no":"36",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check the functioning of blowers and fan trays by sensing the air flow.",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 37,
+  "Sl_no":"37",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check whether the following lamps are glowing.MAINS CABINET ON,115V/400 REF",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 38,
+  "Sl_no":"38",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check whether the following lamps are glowing.MAINS  NOT NORMAL ACH CABINET ON",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 39,
+  "Sl_no":"39",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check whether the following lamps are glowing.MAINS  NOT NORMAL ACH CABINET ON",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 40,
+  "Sl_no":"40",
+  "days":7,
+  "Periodicity":"Weekly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/Tracker_Mount.mp4",
+      "textContent":"Check whether the following lamps are glowing.MAINS  NOT NORMAL ACH CABINET ON",
+      "pdfLink":"/pdf/1.pdf"
+   
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 41,
+  "Sl_no":"41",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Fill the refrigerant if the  Level is low-Compressor HP/LP Cut Out",
+      "pdfLink":"/pdf/1.pdf"  
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 42,
+  "Sl_no":"42",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Verify the power  Connections-Compressor HP/LP Cut Out",
+      "pdfLink":"/pdf/1.pdf"
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 43,
+  "Sl_no":"43",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Verify & rectify Condenser Fan",
+      "pdfLink":"/pdf/1.pdf"
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 44,
+  "Sl_no":"44",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check, verify & rectify any burnt subparts like MCB, MPCB- Control Panel",
+      "pdfLink":"/pdf/1.pdf"
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 45,
+  "Sl_no":"45",
+  "days":365,
+  "Periodicity":"Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check, verify & rectify the PLC output & input connections as per  electrical drawing- Control Panel",
+      "pdfLink":"/pdf/1.pdf"
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 46,
+  "Sl_no":"46",
+  "days":30,
+  "Periodicity":"Monthly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Physical inspection  for leakages-Condenser & Pump Motor Assembly",
+      "pdfLink":"/pdf/1.pdf"
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["grease","oil","gasket"]
+    }
+  ]
+
+},
+
+{
+  "ID": 47,
+  "Sl_no":"47",
+  "days":30,
+  "Periodicity":"Monthly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Lubricate the azimuth and elevation stowage locks with light oil or grease. Release the locks and ensure that the designator freely moves over its full training and elevation travel ranges.",
+      "pdfLink":"/pdf/1.pdf"
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 48,
+  "Sl_no":"48",
+  "days":182,
+  "Periodicity":"Half Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"General Maintenance Routine for Cabinets and Mechanical Parts:",
+      "pdfLink":"/pdf/1.pdf"
+
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 49,
+  "Sl_no":"49",
+  "days":182,
+  "Periodicity":"Half Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Procedure For Check Function ",
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["3 mm Allen key, Screw driver M4, 2.5 mm Allen key, Stucarit Ditch paste"]
+    }
+  ]
+
+},
+
+{
+  "ID": 50,
+  "Sl_no":"50",
+  "days":182,
+  "Periodicity":"Half Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Verify and rectify Tube & Fins damage Condenser",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 51,
+  "Sl_no":"51",
+  "days":182,
+  "Periodicity":"Half Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check, verify & rectify the Wire Connection as per electrical diagram Wire Connection",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 52,
+  "Sl_no":"52",
+  "days":182,
+  "Periodicity":"Half Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Verify & rectify power Connections Pump Motor Assembly",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 53,
+  "Sl_no":"53",
+  "days":182,
+  "Periodicity":"Half Yearly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Replace filter element  Of the clogged filter &  check the input cable  to pump motor Micro Filter Half Yearly Or 2000 hours of operation",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 54,
+  "Sl_no":"54",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Clean the honey comb filter at the bottom of the cabinet.",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 55,
+  "Sl_no":"55",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Clean the honey comb filter at the bottom of the cabinet.",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 56,
+  "Sl_no":"56",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Clean the honey  comb filter at the  bottom of cabinet.",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["4 mm Screw driver, 3 mm Screw driver"]
+    }
+  ]
+
+},
+
+{
+  "ID": 57,
+  "Sl_no":"57",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Clean the honey  comb filter at the  bottom of cabinet.",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 58,
+  "Sl_no":"58",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Clean the honey  comb filter at the  bottom of cabinet.",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 61,
+  "Sl_no":"61",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Physical inspection  for leakages-Compressor HP/LP Cut Out PHE Dryer/Strainer",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 59,
+  "Sl_no":"59",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Verify & rectify the  power connections-Condenser Fan Control Panel",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+},
+
+{
+  "ID": 60,
+  "Sl_no":"60",
+  "days":91,
+  "Periodicity":"Quarterly",
+  "Support": [
+    {
+      "imageLink":"/image/image2.PNG",
+      "videoLink":"PM/video/TV_Camera.mp4",
+      "textContent":"Check and replace the  faulty pressure sensors Micro Filter",  
+      "pdfLink":"/pdf/1.pdf"
+    }
+  ],
+  "Itemrequired":[
+    {
+      "items":["Light oil or grease"]
+    }
+  ]
+
+}
+]
+
+}

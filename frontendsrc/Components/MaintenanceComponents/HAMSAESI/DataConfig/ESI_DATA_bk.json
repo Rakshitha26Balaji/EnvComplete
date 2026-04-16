@@ -1,0 +1,128 @@
+{
+    "ESI_DATA": [
+  
+          {
+        "id": 1,
+        "name": "TREBOVANIE",
+        "color": "rgba(0, 255, 255, 0.2)",
+        "left": "322px",
+        "top": "48px",
+        "width": "168px",
+        "height": "72px"
+      },
+      {
+        "id": 2,
+        "name": "SHTIL",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "522px",
+        "top": "48px",
+        "width": "168px",
+        "height": "72px"
+      },
+      {
+        "id": 3,
+        "name": "EOGFCS-P",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "722px",
+        "top": "48px",
+        "width": "168px",
+        "height": "72px"
+      },
+  
+      {
+        "id": 4,
+        "name": "EOGFCS-SB",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "922px",
+        "top": "48px",
+        "width": "168px",
+        "height": "72px"
+      },
+  
+      {
+        "id": 5,
+        "name": "WIND",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "50px",
+        "top": "234px",
+        "width": "168px",
+        "height": "72px"
+      },
+      {
+        "id": 6,
+        "name": "LRS-32",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "74px",
+        "top": "350px",
+        "width": "95px",
+        "height": "32px"
+      },
+      {
+        "id": 7,
+        "name": "LRS-35",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "74px",
+        "top": "410px",
+        "width": "95px",
+        "height": "40px"
+      },
+      {
+        "id": 8,
+        "name": "LRS-78",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "70px",
+        "top": "478px",
+        "width": "96px",
+        "height": "40px"
+      },
+  
+      {
+        "id": 9,
+        "name": "INS SA1",
+        "color": "rgba(0, 255, 255, 0.2)",
+        "left": "46px",
+        "top": "588px",
+        "width": "168px",
+        "height": "72px"
+      },
+      {
+        "id": 10,
+        "name": "INS SA2",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "43px",
+        "top": "689px",
+        "width": "168px",
+        "height": "72px"
+      },
+  
+      {
+        "id": 11,
+        "name": "COTS 1 TRACK DATA",
+        "color": "rgba(255, 0, 255, 0.2)",
+        "left": "1140px",
+        "top": "513px",
+        "width": "163px",
+        "height": "72px"
+      },
+      {
+        "id": 12,
+        "name": "COTS 1 RAW VIDEO",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "1143px",
+        "top": "396px",
+        "width": "164px",
+        "height": "72px"
+      },
+  
+      {
+        "id": 13,
+        "name": "SSR",
+        "color": "rgba(0, 0, 255, 0.2)",
+        "left": "595px",
+        "top": "853px",
+        "width": "168px",
+        "height": "72px"
+      }
+      
+    ]
+  }

@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  /* background: #1093df; */
+  /* background-image:linear-gradient(to Right,rgba(159, 199, 223, 0.5),rgba(240, 244, 245, 0.6)), url('/public/Icons/o6.jpg'); */
+  /* background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover; */
+  /* min-height: 720px;
+  min-width: 320px; */
+}
+
+html,
+body {
+  /* height: 100%; */
+  /* background-image:linear-gradient(to Right,rgba(159, 199, 223, 0.5),rgba(240, 244, 245, 0.6)), url('/public/Icons/o6.jpg'); */
+}
+/* 
+#root {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+} */
+.rootApp{
+display: flex;
+height:100vh;
+align-items: center;
+justify-content: center;
+/* margin-top: 10vh; */
+
+/* padding-top: 210px; */
+}
+
+/* .mainApp{
+  background-image:linear-gradient(to Right,rgba(223, 159, 159, 0.205),rgba(245, 240, 240, 0.171)), url('/public/Icons/i.jpg'); 
+  height: max-content;
+ background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+ min-height: 720px;
+} */
+
+.App {
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.2);
+  max-width: 615px;
+  padding-bottom: 45px;
+  /* padding-top: 46px; */
+  text-align: center;
+  width: 90%;
+}
+.App > .logo {
+  max-width: 90%;
+
+}
+.App > .form {
+  margin-bottom: 30px;
+  margin-top: 35px;
+}
+
+.input-group {
+  margin-bottom: 26px;
+}
+.input-group:nth-last-child(-n + 2) {
+  margin-bottom: 50px;
+}
+.input-group > label,
+.input-group > input {
+  font-family: 'Roboto', sans-serif;
+  max-width: 420px;
+  text-align: left;
+  width: 80%;
+}
+.input-group > label {
+  color: #676767;
+  display: inline-block;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+.input-group > input {
+  background: #f2f2f5;
+  border-radius: 4px;
+  border: 1px solid #e5e5e5;
+  color: #676767;
+  font-size: 16px;
+  height: 40px;
+  outline: 0;
+  padding: 0 15px;
+  transition: all 0.3s;
+}
+.input-group > input:focus {
+  background: rgb(0, 0, 0);
+  border-color: #c4c4c4;
+}
+.input-group > input::placeholder {
+  color: #c4c0c0;
+  font-size: 16px;
+}
+
+button {
+  border-radius: 5px;
+  border: none;
+  color: rgb(250, 248, 248);
+  cursor: pointer;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  max-width: 420px;
+  outline: 0;
+  padding: 10px 0;
+  transition: background 0.3s;
+  width: 80%;
+}
+button.primary {
+  background: #f1f1f1;
+}
+button.primary:hover {
+  background: #ffffff;
+}
+button.secondary {
+  background: #f7f7f7;
+}
+button.secondary:hover {
+  background: #fafafa;
+}
+
+
+/* Adjust the size of the DatePicker input field */
+.centered-datepicker .react-datepicker__input-container input {
+  width: 11vw; /* Adjust the width as needed */
+  height: 3vh; /* Adjust the height as needed */
+  font-size: 0.9rem; 
+  /* font-weight: bolder; */
+  text-align: center;/* Adjust the font size as needed */
+}
+
+/* Adjust the label styles if necessary */
+.centered-datepicker label {
+  font-size: 0.9rem; /* Adjust the font size as needed */
+  text-align: center;
+  /* Add other styles as needed */
+}
+
+.card1{
+  border-radius: 15px;
+  margin:0px 20px;
+  cursor:'pointer';
+  transform: scale(0.9);
+  transition: transform 150ms ease-in;
+  box-shadow: 0.2s linear;
+  background: white;
+  box-shadow: 10px 10px 5px -2px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow:10px 10px 5px -2px rgba(0, 0, 0, 0.75);
+  -mox-box-shadow:10px 10px 5px -2px rgba(0, 0, 0, 0.75);
+  
+}
+
+.card1:hover{
+  transform: scale(1);
+  box-shadow: 10px 10px 28px -2px rgba(0, 0, 0, 0.75);
+  -webkit-box-shadow:10px 10px 28px -2px rgba(0, 0, 0, 0.75);
+  -mox-box-shadow:10px 10px 28px -2px rgba(0, 0, 0, 0.75);
+}
+
+
+
+.mainApp {
+  background-image:linear-gradient(to Right,rgba(0, 0, 0, 0.247),rgba(0, 0, 0, 0.233)), url('/public/Icons/i.jpg');
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.rootApp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-card {
+  background: #000000b2; /* dark gray card */
+  border: 2px solid #ffffff; /* slate yellow / gold border */
+  border-radius: 16px;
+  padding: 40px 60px;
+  /* box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); subtle glow */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.425);
+  text-align: center;
+  color: #f1f1f1; /* light text for contrast */
+  width: 400px;
+
+}
+
+.input-group {
+  margin: 15px 0;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #ffffff; /* slate label */
+  font-family: 'Times New Roman', Times, serif;
+
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #8fdef1;
+  background-color: #2a2a2a;
+  color: #ffffff;
+  /* font-family: 'Times New Roman', Times, serif; */
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  outline: none;
+  border-color: #00ccff; /* brighter yellow on focus */
+  box-shadow: 0 0 8px #00eeff;
+}
+
+.primary {
+  background-color: #37afd4; /* slate yellow button */
+  color: #1a1a1a;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+}
+
+.primary:hover {
+  background-color: #00d9ff; /* brighter yellow on hover */
+}
+
+.logo {
+  color: #37afd4;
+  font-weight: bold;
+  margin-top: 10px;
+}

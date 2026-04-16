@@ -1,0 +1,206 @@
+{
+  "IMAGE_DATA": [
+    {
+      "imagePath": "/image/ESI_TEG_TALWAR.PNG",
+      "imageWidth": "1350px",
+      "imageHeight": "950px",
+      "imageZoomScale": "0.85",
+      "Options":["Signal Details","Interactive Procedure"],
+      "LeftPadding":"2rem"
+    }
+  ],
+  "ESI_DATA": [
+    {
+      "id": 1,
+      "name": "LRS-32",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "78px",
+      "top": "99px",
+      "width": "96px",
+      "height": "32px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TREBOVANIE_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "LRS-35",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "78px",
+      "top": "146px",
+      "width": "96px",
+      "height": "32.5px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/SHTIL_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "LRS-78",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "81px",
+      "top": "194px",
+      "width": "97px",
+      "height": "32px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/EOGFCS-P_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "RDIB",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "81px",
+      "top": "264px",
+      "width": "97px",
+      "height": "26px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/EOGFCS-SB_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "SDN LINK-1",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "300px",
+      "top": "410px",
+      "width": "248px",
+      "height": "81px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/WIND_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "SDN LINK-2",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "831px",
+      "top": "410px",
+      "width": "249px",
+      "height": "80px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/LRS_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "CMS",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "620px",
+      "top": "426px",
+      "width": "139px",
+      "height": "54px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/LRS_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "EON-P",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "620px",
+      "top": "512px",
+      "width": "139px",
+      "height": "54px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/LRS_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "EON-SB",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "622px",
+      "top": "594px",
+      "width": "138px",
+      "height": "55px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/INS_SA1_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "INS-SA",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "622px",
+      "top": "679px",
+      "width": "138px",
+      "height": "53px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/INS_SA2_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "WIND",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "622px",
+      "top": "762px",
+      "width": "138px",
+      "height": "55px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/COTS1_ RAW_VIDEO_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "NTP",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "622px",
+      "top": "846px",
+      "width": "138px",
+      "height": "54px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/SSR_INTERFACE.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    }
+  ]
+}

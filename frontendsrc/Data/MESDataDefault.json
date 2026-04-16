@@ -1,0 +1,1322 @@
+{
+    "mes": [
+      {
+        "id": "1",
+        "name": "MES",
+        "path": "/MaintenanceAll",
+        "descriptionAll": [
+          {
+            "textDisplay": "",
+            "htmlPage": "",
+            "linkPage": "",
+            "component": "",
+            "frontimagename": "system.png"
+          }
+        ],
+        "children": [
+          {
+            "id": "2",
+            "name": "SYSTEM MAINTENANCE",
+            "children": [
+              {
+                "id": "sub_module1",
+                "name": "SYSTEM DETAILS",
+                "children": [
+                  {
+                    "id": "sub_module3",
+                    "name": "RUNNING HOUR",
+                    "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/runninghours",
+                    "description": [
+                      {
+                        "textDisplay": "",
+                        "htmlPage": "",
+                        "linkPage": "",
+                        "component": "",
+                        "frontimagename": ""
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module3",
+                    "name": "SYSTEM STRUCTURE BREAKDOWN ",
+                    "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SystemBrk",
+                    "description": [
+                      {
+                        "textDisplay": "",
+                        "htmlPage": "",
+                        "linkPage": "",
+                        "component": "SSB",
+                        "frontimagename": "",
+                        "maximize": "yes"
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "BLOCK DIAGRAM",
+                    "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/blockdiagram",
+                    "description": [
+                      {
+                        "textDisplay": "",
+                        "htmlPage": "",
+                        "linkPage": "http://192.168.0.20:9001/weblink1",
+                        "component": "",
+                        "frontimagename": ""
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "WIRE LIST & CABLE LIST",
+                    "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/Wirelist",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "SCHEMATIC DIAGRAMS",
+                    "children": [
+                      {
+                        "id": "sub_module3",
+                        "name": "X-BAND RADAR ",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "SYSTEM INTERFACE",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/XBR/SYSInterface",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "SIGNAL PROCESSOR",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/XBR/SignalProcessor",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "RADAR CONTROLLER",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/XBR/RadarCTRL",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "FOUR CHANNEL RECEIVER",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/XBR/FourChannelRcv",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "TRACKER SERVO CABINET ",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "SERVO CONTROLLER",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/TSC/ServoCtrl",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "LOGISTICS CONTROLLER",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/TSC/LogisticCtrl",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "TRACKER PROCESSOR CABINET ",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "SYNC TIMER INTERFACE PCB                                                                                                  ",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/TPC/SyncTPCB",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "I/O PARALLEL IN/OUT",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/TPC/IOParallelInOut",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "PCB,VIDEO DISTRIBUTION",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/TPC/PCBVideo",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "COMBAT MANAGEMENT UNIT ",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "SYNC TIMER INTERFACE PCB",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CMU/SYNC_TIMER_INTERFACE_PCB",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "SWITCHING IO",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CMU/SwitchIO",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "REF.DATA INTERFACE",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CMU/RefDataInter",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "VIDEO INSERTION AMPLIFIER",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CMU/VIDEO_INSETION_AMPLIFIER",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "RAW VIDEO INTERFACE ",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CMU/RAW_VIDEO_INTERFACE",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "TRACKER CONTROL CONSOLE",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "MONITOR VIDEO MULTIPLEXER",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/TCC/MONITOR_VIDEO_MULTIPLEXER",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "WEAPON CONTROL CONSOLE",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": " MONITOR VIDEO MULTIPLEXER",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/WCC/MONITOR_VIDEO_MULTIPLEXER",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "I/O CONTROLLER 30",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/WCC/IOC30",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "COMPACT WEAPON CONTROL MODULE-A190",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "DISCRETE INTERFACE PCB A190",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CWCM-190/DIPCBA190",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "WIO_CWCM A190",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CWCM-190/WIO_CWCMA190",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "COMPACT WEAPON CONTROL MODULE–SR",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "RESOLVER INTERFACE PCB",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CWCM-SR/RIPCB",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "DISCRETE INTERFACE PCB",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CWCM-SR/DIPCB",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "RATE GENERATION CARD",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CWCM-SR/RateGenCard",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "WIO_CWCM30_P_SB",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/CWCM-SR/WIO_CWCM",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "PERFORMANCE MONITORING SYSTEM",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "SDI RECEIVER PCB",
+                            "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/SchematicDiagrams/PMS/SDI_RECEIVER_PCB",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "EXTERNAL SYSTEM INTERFACE DETAILS",
+                    "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/ESIDetails",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module3",
+                    "name": "ATS SCHEDULE & REPORTS ",
+                    "children": [
+                      {
+                        "id": "sub_module2",
+                        "name": "FATS REPORTS",
+                        "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/AtsSch&Report/NOPVCLASS/AppHAT",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "HATS REPORTS",
+                        "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/AtsSch&Report/NOPVCLASS/AppHAT",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "SATS REPORTS",
+                        "path": "/Maintenance/system_maintenance/SYSTEM_DETAILS/AtsSch&Report/NOPVCLASS/AppSAT",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "sub_module1",
+                "name": "MAINTENANCE TASK",
+                "children": [
+                  {
+                    "id": "1",
+                    "name": "PERIODIC MAINTENANCE",
+                    "path": "/Maintenance/system_maintenance/MAINTENANCETASK/PERIODIC",
+                    "description": [
+                      {
+                        "textDisplay": "",
+                        "htmlPage": "",
+                        "linkPage": "",
+                        "component": "PeriodicMaintenance",
+                        "frontimagename": ""
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "CONDITION BASED MAINTENANCE",
+                    "path": "/Maintenance/system_maintenance/MAINTENANCETASK/ConditionBasedMaint",
+                    "children": [
+                      {
+                        "id": "sub_module3",
+                        "name": "THERMAL IMAGER",
+                        "path": "/Maintenance/system_maintenance/MAINTENANCETASK/ConditionBasedMaint/THERMALIMAGER",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "LOCAL RANGE FINDER        ",
+                        "path": "/Maintenance/system_maintenance/MAINTENANCETASK/ConditionBasedMaint/LRF",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "TV CAMERA  ",
+                        "path": "/Maintenance/system_maintenance/MAINTENANCETASK/ConditionBasedMaint/TVC",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "CHILLER UNIT",
+                        "path": "/Maintenance/system_maintenance/MAINTENANCETASK/ConditionBasedMaint/CHILLERUNIT",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "TARGET DESIGNATION SIGHT        ",
+                        "path": "/Maintenance/system_maintenance/MAINTENANCETASK/ConditionBasedMaint/TDS",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1",
+                    "name": "LOG ",
+                    "path": "/Maintenance/system_maintenance/MAINTENANCETASK/PERIODIC/DEFECTLOG",
+                    "description": [
+                      {
+                        "textDisplay": "",
+                        "htmlPage": "",
+                        "linkPage": "",
+                        "component": "PeriodicMaintenanceLog",
+                        "frontimagename": ""
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "sub_module1",
+                "name": "TESTING & TUNING",
+                "children": [
+              
+                      {
+                        "id": "sub_module3",
+                        "name": "X-BAND RADAR    ",
+                        "path": "/Maintenance/system_maintenance/TESTING&TUNING/subunits/xbr",
+                        "children": [
+                          {
+                            "id": "sub_module3",
+                            "name": "FACTORY REPORT",
+                            "path": "/Maintenance/system_maintenance/TESTING&TUNING/subunits/xbr/fac_report",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "PROCEDURE      ",
+                            "path": "/Maintenance/system_maintenance/TESTING&TUNING/subunits/xbr/procedures",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TABLE FORM FILL UP DETAILS",
+                            "path": "/Maintenance/system_maintenance/TESTING&TUNING/subunits/xbr/table_form",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "REPORT",
+                            "path": "/Maintenance/system_maintenance/TESTING&TUNING/subunits/xbr/report",
+                            "children": []
+                          }
+                        ]
+                      }
+                 
+                ]
+              },
+              {
+                "id": "sub_module1",
+                "name": "ALIGNMENT",
+                "children": [
+                  {
+                    "id": "sub_module2",
+                    "name": "FACTORY ALIGNMENT OF TM",
+                    "children": [
+                      {
+                        "id": "sub_module3",
+                        "name": "TOOLS REQUIRED",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/FactoryAlgnofTM/ToolsReq",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "PROCEDURE",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/FactoryAlgnofTM/Procedure",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "VIDEO",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/FactoryAlgnofTM/Videos",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "PARAMETERS",
+                        "children": [
+                          {
+                            "id": "sub_module3",
+                            "name": "TO BE MEASURED                           ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/FactoryAlgnofTM/Parameters/ParamToMeasure",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TO BE RECORDED                             ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/FactoryAlgnofTM/Parameters/ParamTorecord",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "ALIGNMENT RECORD & REPORT",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/FactoryAlgnofTM/AlignRecordLog",
+                        "description": [
+                          {
+                            "textDisplay": "",
+                            "htmlPage": "",
+                            "linkPage": "",
+                            "component": "AlignRecordFatTm",
+                            "frontimagename": ""
+                          }
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "HARBOUR ALIGNMENT OF TM",
+                    "children": [
+                      {
+                        "id": "sub_module4",
+                        "name": "TOOLS REQUIRED ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourofTM/ToolsReq",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "PROCEDURE ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourofTM/Procedure",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "VIDEO                                             ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourofTM/Videos",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "PARAMETERS  ",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "TO BE MEASURED  ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourofTM/Parameters/ParamToMeasure",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "TO BE RECORDED  ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourofTM/Parameters/ParamTorecord",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "ALIGNMENT RECORD & REPORT ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourofTM/AlignRecordLog",
+                        "description": [
+                          {
+                            "textDisplay": "",
+                            "htmlPage": "",
+                            "linkPage": "",
+                            "component": "AlignRecordHatTm",
+                            "frontimagename": ""
+                          }
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "SR GM-TM ALIGNMENT",
+                    "children": [
+                      {
+                        "id": "sub_module4",
+                        "name": "TOOLS REQUIRED  ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofShtRangGM/ToolsReq",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "PROCEDURE  ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofShtRangGM/Procedure",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "VIDEO                     ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofShtRangGM/Videos",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "PARAMETERS   ",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "TO BE MEASURED   ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofShtRangGM/Parameters/ParamToMeasure",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "TO BE RECORDED   ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofShtRangGM/Parameters/ParamTorecord",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "ALIGNMENT RECORD & REPORT  ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofShtRangGM/AlignRecordLog",
+                        "description": [
+                          {
+                            "textDisplay": "",
+                            "htmlPage": "",
+                            "linkPage": "",
+                            "component": "AlignRecordFatSrGM",
+                            "frontimagename": ""
+                          }
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "MR GM-TM ALIGNMENT",
+                    "children": [
+                      {
+                        "id": "sub_module4",
+                        "name": "TOOLS REQUIRED   ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofLongRangGM/ToolsReq",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "PROCEDURE   ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofLongRangGM/Procedure",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "VIDEO   ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofLongRangGM/Videos",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "PARAMETERS    ",
+                        "children": [
+                          {
+                            "id": "sub_module4",
+                            "name": "TO BE MEASURED    ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofLongRangGM/Parameters/ParamToMeasure",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module4",
+                            "name": "TO BE RECORDED    ",
+                            "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofLongRangGM/Parameters/ParamTorecord",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module4",
+                        "name": "ALIGNMENT RECORD & REPORT    ",
+                        "path": "/Maintenance/system_maintenance/CALIBRATION&ALIGN/HarbourAlgofLongRangGM/AlignRecordLog",
+                        "description": [
+                          {
+                            "textDisplay": "",
+                            "htmlPage": "",
+                            "linkPage": "",
+                            "component": "AlignRecordFatMrGm",
+                            "frontimagename": ""
+                          }
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+               
+                  
+                    "id": "sub_module1",
+                    "name": "INSTALLATION OF UNITS",
+                    "children": [
+                      {
+                        "id": "sub_module3",
+                        "name": "INSTALLATION INSTRUCTIONS",
+                        "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/INSTALLATION_INSTRUCTIONS",
+                        "children": [
+                          {
+                            "id": "sub_module3",
+                            "name": "TRACKER MOUNT ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/INSTALLATION_INSTRUCTIONS/Tracker_Mount",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "X-BAND RADAR  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/INSTALLATION_INSTRUCTIONS/Radar",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "CHILLER UNIT ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/INSTALLATION_INSTRUCTIONS/Chiller_Unit",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TARGET DESIGNATION SIGHT ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/INSTALLATION_INSTRUCTIONS/Target_Designator_sight",
+                            "children": []
+                          }
+                          
+                         
+                          
+                        ]
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "ASSEMBLY & DEASSEMBLY OF UNITS ",
+                        "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY",
+                        "children": [
+                          
+                          {
+                            "id": "sub_module3",
+                            "name": "TRACKER MOUNT  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tm",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS  ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tm/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES     ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tm/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS    ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tm/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "X-BAND RADAR   ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/xbr",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                                                          ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/xbr/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES          ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/xbr/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                                                                                                                                                        ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/xbr/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TRACKER SERVO CABINET                                                ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tsc",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                  ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tsc/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES         ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tsc/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                 ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tsc/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TRACKER PROCESSOR CABINET           ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tpc",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS               ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tpc/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES             ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tpc/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                                                                                             ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tpc/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "CHILLER UNIT  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/chillerunit",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/chillerunit/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                                                                               ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/chillerunit/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS   ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/chillerunit/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "COMBAT MANAGEMENT UNIT    ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cmu",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                      ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cmu/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                     ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cmu/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                   ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cmu/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TRACKER CONTROL CONSOLE     ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS          ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES              ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS             ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "WEAPON CONTROL CONSOLE   ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                                                                       ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                                                                                                    ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                                                                                 ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tcc_wcc/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "COMPACT WEAPON CONTROL MODULE-A190  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                                                     ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                                                                                  ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                                                                ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "COMPACT WEAPON CONTROL MODULE–SR  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS             ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES  ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS      ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/cwcms/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TARGET DESIGNATOR SIGHT    ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tds",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                          ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tds/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                      ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tds/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                    ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/tds/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "PERFORMANCE MONITORING SYSTEM    ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/pms",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                                                       ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/pms/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES               ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/pms/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                              ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/pms/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "POWER DISTRIBUTION PANEL ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                        ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                                    ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                   ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "FILTER UNIT   ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                 ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                                       ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                    ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "TRANSFORMER UNIT  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                      ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                                             ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                      ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "VOLTAGE CONVERTOR  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp",
+                            "children": [
+                              {
+                                "id": "sub_module3",
+                                "name": "VIDEOS                                                           ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/videos",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "PROCEDURES                                      ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/procedures",
+                                "children": []
+                              },
+                              {
+                                "id": "sub_module3",
+                                "name": "TOOLS DETAILS                                               ",
+                                "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/ASSEMBLY_DESASSEMBLY/vc_tc_fu_pdp/toolsreq",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "CONNECTORISATION INSTRUCTIONS",
+                        "children": [
+                          {
+                            "id": "sub_module3",
+                            "name": "TOOLS DETAILS",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/CONNECTORISATION_INSTRUCTIONS/toolsdetails",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "VIDEOS ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/CONNECTORISATION_INSTRUCTIONS/videos",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "PROCEDURES ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/CONNECTORISATION_INSTRUCTIONS/procedures",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "sub_module2",
+                        "name": "SETTING TO WORK",
+                        "children": [
+                          {
+                            "id": "sub_module3",
+                            "name": "PROCEDURES  ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/STW/procedures",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "FINAL REPORT ",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/STW/finalreport",
+                            "children": []
+                          },
+                          {
+                            "id": "sub_module3",
+                            "name": "STW VIDEO UPLOAD",
+                            "path": "/Maintenance/system_maintenance/INSTALLATION_UNIT/STW/uploadvideoofstw",
+                            "description": [
+                              {
+                                "textDisplay": "",
+                                "htmlPage": "",
+                                "linkPage": "",
+                                "component": "VideoUpload",
+                                "frontimagename": ""
+                              }
+                            ],
+                            "children": []
+                          }
+                      
+                      
+                        ]
+                      }
+                      
+                    
+                  
+                ]
+              },
+              {
+                "id": "sub_module1",
+                "name": "DOCUMENTS",
+                "children": [
+                  {
+                    "id": "sub_module2",
+                    "name": "PACKAGING DOCUMENT",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/PD",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "INSTALLATION MANUAL",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/IM",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "USER HAND BOOK",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/UHB",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "CBD VER 1",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/CBDv1",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "CBD VER 2",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/CBDv2",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "TM PART 1",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/TMP1",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "TM PART 2",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/TMP2",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "TM PART 3",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/TMP3",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "TM PART 4",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/TMP4",
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "OEM MANUALS",
+                    "path": "/Maintenance/system_maintenance/DOCUMENTS/OEMmanuals",
+                    "children": [
+                      {
+                        "id": "sub_module3",
+                        "name": "BOOK 1-SENSOR HANDBOOKS",
+                        "path": "/Maintenance/system_maintenance/DOCUMENTS/OEMmanuals/BOOK_1_SENSOR_HANDBOOKS",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "BOOK 2-CONSOLES TCC WCC",
+                        "path": "/Maintenance/system_maintenance/DOCUMENTS/OEMmanuals/BOOK_2_CONSOLES_TCC_WCC",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "BOOK 3-CONSOLES PMS",
+                        "path": "/Maintenance/system_maintenance/DOCUMENTS/OEMmanuals/BOOK_3_CONSOLES_PMS",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "BOOK 4-CONSOLE MODULES",
+                        "path": "/Maintenance/system_maintenance/DOCUMENTS/OEMmanuals/BOOK_4_CONSOLE_MODULES",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "BOOK 5- CHILLER UNIT",
+                        "path": "/Maintenance/system_maintenance/DOCUMENTS/OEMmanuals/BOOK_5_CHILLER_UNIT",
+                        "children": []
+                      },
+                      {
+                        "id": "sub_module3",
+                        "name": "BOOK 6- LOCAL REFERENCE SYSTEM",
+                        "path": "/Maintenance/system_maintenance/DOCUMENTS/OEMmanuals/BOOK_6_LOCAL_REFERENCE_SYSTEM",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+      
+          {
+            "id": "2",
+            "name": "E-SPTA MODULE",
+            "children": [
+              {
+                "id": "sub_module1",
+                "name": "SPARES MANAGEMENT",
+                "children": [
+                  {
+                    "id": "sub_module2",
+                    "name": "OB SPARES ",
+                    "path": "/Maintenance/E-SPTA/SparesMng/OBsite",
+                    "description": [
+                      {
+                        "textDisplay": "",
+                        "htmlPage": "",
+                        "linkPage": "",
+                        "component": "OBSpare",
+                        "frontimagename": ""
+                      }
+                    ],
+                    "children": []
+                  },
+                  {
+                    "id": "sub_module2",
+                    "name": "B&D SPARES ",
+                    "path": "/Maintenance/E-SPTA/SparesMng/B&Dsite",
+                    "description": [
+                      {
+                        "textDisplay": "",
+                        "htmlPage": "",
+                        "linkPage": "",
+                        "component": "BandDSpares",
+                        "frontimagename": ""
+                      }
+                    ],
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }

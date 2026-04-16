@@ -1,0 +1,34 @@
+{
+    "TiltMeasurementList":[
+        {
+            "id": "1",
+            "label": "TM",
+            "key": "TM"
+            
+           
+        },
+        {
+            "id": "2",
+            "label": "GM-MR",
+            "key": "GMMR"
+            
+           
+        },
+        {
+            "id": "3",
+            "label": "GM-M1",
+            "key": "GMM1"
+            
+           
+        },
+        {
+            "id": "4",
+            "label": "GM-M2",
+            "key": "GMM2"
+            
+           
+        }
+      
+
+    ]
+}

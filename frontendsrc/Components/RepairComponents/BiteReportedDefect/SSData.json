@@ -1,0 +1,230 @@
+{
+    "SSData": [
+        {
+            "id": "2",
+            "label": "PMS-SYSTEM CONTROLLER LINK WITH MROT UNAVAILABLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TSC_DESCRIPTION.pdf",
+            "pageLink": "http://localhost:9001/BD/SS/PMS/SCUM",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "3",
+            "label": "PMS-TCC SCENARIO SWITCHING NOT POSSIBLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TSC_DESCRIPTION.pdf",
+            "pageLink": "http://localhost:9001/BD/ECS/SSR/TDNA",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "4",
+            "label": "PMS-TCC VIDEO RECORDING NOT POSSIBLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TSC_DESCRIPTION.pdf",
+            "pageLink": "http://192.168.0.20:9001/weblink1",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "5",
+            "label": "PMS-WCC SCENARIO SWITCHING NOT POSSIBLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TSC_DESCRIPTION.pdf",
+            "pageLink": "http://localhost:9001/BD/SS/PMS/WCCSSNA",
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "6",
+            "label": "PMS-WCC VIDEO RECORDING NOT POSSIBLE",
+            "imageLink": "/image/image8.PNG",
+            "videoLink": "/video/Antenna_Units.mp4",
+            "pdfLink": "BD/pdf/TSC_DESCRIPTION.pdf",
+            "pageLink": "http://localhost:9001/BD/SS/PMS/WCCVIDEOSSNA",
+            
+            "data": [
+                {
+                    "ItemDetails": [
+                        {
+                            "details": [
+                                "How this weapon works",
+                                "How this weapon is operated"
+                            ]
+                        }
+                    ],
+                    "ItemDescription": [
+                        {
+                            "description": [
+                                "TVC Not Work 1 is very neccesary to do Wipe out function",
+                                "TVC Not Work 1 "
+                            ]
+                        }
+                    ],
+                    "Itemrequired": [
+                        {
+                            "items": [
+                                "grease",
+                                "oil",
+                                "gasket"
+                            ]
+                        }
+                    ],
+                    "Toolsrequired": [
+                        {
+                            "tools": [
+                                "crewdriver",
+                                "burner"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

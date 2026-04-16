@@ -1,0 +1,102 @@
+{
+    "ParallaxList":[
+
+        {
+            "id": "1",
+            "label": "SIRP",
+            "key": "SIRP"
+            
+           
+        },
+        {
+            "id": "2",
+            "label": "TM",
+            "key": "TM"
+            
+           
+        },
+        {
+            "id": "3",
+            "label": "COTS-1",
+            "key": "COTS1"
+            
+           
+        },
+        {
+            "id": "4",
+            "label": "COTS-2",
+            "key": "COTS2"
+            
+           
+        },
+        {
+            "id": "5",
+            "label": "COTS-3",
+            "key": "COTS3"
+            
+           
+        },
+        {
+            "id": "6",
+            "label": "GM-MR",
+            "key": "GMMR"
+            
+           
+        },
+        {
+            "id": "7",
+            "label": "GM-M1",
+            "key": "GMM1"
+            
+           
+        },
+        {
+            "id": "8",
+            "label": "GM-M2",
+            "key": "GMM2"
+            
+           
+        },
+        {
+            "id": "9",
+            "label": "FCC-TDS1",
+            "key": "FCCTDS1"
+            
+           
+        },
+        {
+            "id": "10",
+            "label": "FCC-TDS2",
+            "key": "FCCTDS2"
+            
+           
+        },
+        {
+            "id": "11",
+            "label": "FCC-TDS3",
+            "key": "FCCTDS3"
+            
+           
+        },
+        {
+            "id": "12",
+            "label": "LRS",
+            "key": "LRS"
+            
+           
+        },
+        {
+            "id": "13",
+            "label": "WATER-LINE",
+            "key": "WATERLINE"
+            
+           
+        }
+       
+        
+        
+
+
+
+    ]
+}

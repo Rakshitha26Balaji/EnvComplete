@@ -1,0 +1,32 @@
+{
+    "FineSensorList":[
+        {
+            "id": "1",
+            "label": "XBR LOS Tilt",
+            "key": "XBRLOSTilt"
+            
+           
+        },
+        {
+            "id": "2",
+            "label": "LRF",
+            "key": "LRF"
+            
+           
+        },
+        {
+            "id": "3",
+            "label": "TVC",
+            "key": "TVC"
+            
+           
+        },
+        {
+            "id": "4",
+            "label": "IRC",
+            "key": "IRC"
+            
+           
+        }
+    ]
+}

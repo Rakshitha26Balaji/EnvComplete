@@ -1,0 +1,239 @@
+{
+  "IMAGE_DATA": [
+    {
+      "imagePath": "/image/HAMSAESI.jpg",
+      "imageWidth": "1350px",
+      "imageHeight": "950px",
+      "imageZoomScale": "0.85",
+      "Options":["Signal Details","Interactive Procedure"],
+      "LeftPadding":"2rem"
+    }
+  ],
+  "ESI_DATA": [
+    {
+      "id": 1,
+      "name": "TREBOVANIE",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "313px",
+      "top": "42px",
+      "width": "173px",
+      "height": "69px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "SHTIL",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "520px",
+      "top": "42px",
+      "width": "165px",
+      "height": "70px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "EOGFCS-P",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "720px",
+      "top": "43px",
+      "width": "165px",
+      "height": "70px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "EOGFCS-SB",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "920px",
+      "top": "40px",
+      "width": "165px",
+      "height": "72px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "WIND",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "48px",
+      "top": "226px",
+      "width": "159px",
+      "height": "73px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "LRS-32",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "77px",
+      "top": "335px",
+      "width": "98px",
+      "height": "38px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "LRS-35",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "78px",
+      "top": "400px",
+      "width": "98px",
+      "height": "41px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "LRS-78",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "77px",
+      "top": "470px",
+      "width": "96px",
+      "height": "40px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "INS SA1",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "47px",
+      "top": "580px",
+      "width": "160px",
+      "height": "72px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "INS SA2",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "47px",
+      "top": "680px",
+      "width": "160px",
+      "height": "73px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "COTS 1 RAW VIDEO",
+      "color": "rgba(255, 0, 0, 0.4)",
+      "left": "1141px",
+      "top": "504px",
+      "width": "169px",
+      "height": "73px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "COTS 1 TRACK DATA",
+      "color": "rgba(0, 255, 0, 0.4)",
+      "left": "1140px",
+      "top": "388px",
+      "width": "172px",
+      "height": "72px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/html"
+
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "SSR",
+      "color": "rgba(255, 255, 0, 0.4)",
+      "left": "594px",
+      "top": "844px",
+      "width": "163px",
+      "height": "73px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    },
+
+    {
+      "id": "ERASE",
+      "name": "ERASE",
+      "color": "rgba(255, 255, 255, 0.4)",
+      "left": "1090px",
+      "top": "800px",
+      "width": "198px",
+      "height": "143px",
+      "Support": [
+        {
+          "pdfLink": "/pdf/TV CAMERA DESCRIPTION.pdf",
+          "pageLink": "http://192.168.0.20:9001/weblink1"
+
+        }
+      ]
+    }
+  ]
+}

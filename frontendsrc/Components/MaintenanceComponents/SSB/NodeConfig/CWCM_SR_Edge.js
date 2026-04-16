@@ -1,0 +1,36 @@
+import ReactFlow, { addEdge, applyEdgeChanges, applyNodeChanges, ReactFlowProvider ,Controls,useNodesState,
+    useEdgesState, MarkerType} from 'reactflow';
+
+ export const CWCM_SR_Edge = [
+    { id: 'e1-2', source: '1', target: '2', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e2-3', source: '2', target: '3',  markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e3-4', source: '2', target: '4', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e3-5', source: '2', target: '5', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e3-6', source: '2', target: '6', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e3-7', source: '6', target: '27' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e3-8', source: '6', target: '28' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e2-9', source: '6', target: '29' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e9-10', source: '6', target: '26' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e9-11', source: '3', target: '7' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e9-12', source: '4', target: '8', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-13', source: '4', target: '9' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-14', source: '4', target: '10', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-15', source: '4', target: '11', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-16', source: '4', target: '12', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-17', source: '4', target: '13',  markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-18', source: '4', target: '14' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-19', source: '4', target: '15',  markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-20', source: '8', target: '16', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-21', source: '9', target: '17' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-22', source: '11', target: '19', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-23', source: '11', target: '20', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-24', source: '14', target: '21', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-25', source: '16', target: '22',  markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-26', source: '16', target: '23' , markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-27', source: '17', target: '24',  markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-28', source: '17', target: '25', markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'step' ,sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+{ id: 'e11-29', source: '10', target: '18',  markerEnd: {type: MarkerType.ArrowClosed,color:'black',strokeWidth:4}, type: 'straight',sourceHandle: 'left', targetHandle: 'right',style:{StrokeWidth:4,stroke:'black'}},
+// { id: 'e11-30', source: '1', target: '20', markerEnd: {type: MarkerType.ArrowClosed}, type: 'step' },
+
+
+];

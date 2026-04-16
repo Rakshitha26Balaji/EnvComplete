@@ -1,0 +1,13 @@
+
+.card-container:hover{
+    /* background-image:  */
+    color: rgb(226, 69, 38);
+
+}
+.card:hover{
+    color: rgb(226, 69, 38);  
+}
+/* .card-container:checked{
+    color: rgb(27, 220, 20);
+}
+ */
